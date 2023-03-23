@@ -58,6 +58,44 @@ run_scmultiplex --cpus 12 --config /tungstenfs/scratch/gliberal/Users/MY_SAVE_DI
 
 # Configuring scMultipleX
 
+[00BuildExperiment]
+_General parameters for initializing FAIM-HCS experiment structure_
+
+well_pattern = _Regex pattern for recognizing well ID_
+
+raw_ch_pattern = _Regex pattern for recognizing channel ID_
+
+mask_ending = _Suffix of organoid segmentation image_
+
+base_dir_raw = _Path to raw data directory (folder contains rounds)_
+
+base_dir_save = _Path to save directory_
+
+spacing = _Z,Y,X pixel spacing of region-extracted data in um/pix, comma-separated_
+
+overview_spacing = _Y,X pixel spacing of well overview images, comma-separated_
+
+round_names = _Names of multiplexing rounds, comma-separated_
+
+[00BuildExperiment.round_R0]
+_Round-specific parameters for initializing FAIM-HCS experiment structure_
+
+name = _Round name_
+
+nuc_ending = _Suffix of nuclear segmentation image_
+
+mem_ending = _Suffix of membrane segmentation image_
+
+root_dir = _Path to raw data directory for this round_
+
+fname_barcode_index = _Number of underscores in Yokogawa barcode, integer_
+
+organoid_seg_channel = _Image channel used for organoid segmentation, in format 'C01', 'C02', etc._
+
+nuclear_seg_channel = _Image channel used for nuclear segmentation, in format 'C01', 'C02', etc._
+
+membrane_seg_channel = _Image channel used for membrane segmentation, in format 'C01', 'C02', etc._
+
 # Running scMultipleX
 
 scMultipleX is installed on tungsten at:
