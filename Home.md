@@ -122,6 +122,7 @@ iou_cutoff = _ Float value 0 to 1 for cutoff threshold for matching RX to R0 obj
 
 # Running scMultipleX
 
+### On virtual machines
 scMultipleX is installed on tungsten at:
 scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX
 
@@ -136,7 +137,7 @@ Note:
 - --cpus default is number of cores available for the process on the machine
 - --tasks available are integers 0 - 7
 
-
+### On CPU cluster
 To run on CPU cluster, configure the clusterme.sh file 
 From vcl1043, navigate to folder containing clusterme.sh and run:
 
