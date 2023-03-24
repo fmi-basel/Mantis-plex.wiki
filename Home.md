@@ -59,11 +59,11 @@ run_scmultiplex --cpus 12 --config /tungstenfs/scratch/gliberal/Users/MY_SAVE_DI
 # Configuring scMultipleX
 
 ### [00BuildExperiment]
-_General parameters for initializing FAIM-HCS experiment structure_
+> _General parameters for initializing FAIM-HCS experiment structure_
 
 well_pattern = _Regex pattern for recognizing well ID_
 
-raw_ch_pattern = _Regex pattern for recognizing channel ID_
+raw_ch_pattern = _Regex pattern for recognizing channel ID in raw image files_
 
 mask_ending = _Suffix of organoid segmentation image_
 
@@ -78,7 +78,8 @@ overview_spacing = _Y,X pixel spacing of well overview images, comma-separated_
 round_names = _Names of multiplexing rounds, comma-separated_
 
 ### [00BuildExperiment.round_R0]
-_Round-specific parameters for initializing FAIM-HCS experiment structure_
+> _Round-specific parameters for initializing FAIM-HCS experiment structure. 
+> Include this subsection for each round and update name, e.g. round_R1_
 
 name = _Round name_
 
@@ -90,11 +91,33 @@ root_dir = _Path to raw data directory for this round_
 
 fname_barcode_index = _Number of underscores in Yokogawa barcode, integer_
 
-organoid_seg_channel = _Image channel used for organoid segmentation, in format 'C01', 'C02', etc._
+organoid_seg_channel = _Image channel used for organoid segmentation, e.g. C01_
 
-nuclear_seg_channel = _Image channel used for nuclear segmentation, in format 'C01', 'C02', etc._
+nuclear_seg_channel = _Image channel used for nuclear segmentation, e.g. C01_
 
-membrane_seg_channel = _Image channel used for membrane segmentation, in format 'C01', 'C02', etc._
+membrane_seg_channel = _Image channel used for membrane segmentation, e.g. C04_
+
+### [01FeatureExtraction]
+> _Parameters used during feature extraction_
+
+excluded_plates = _Folder name of plate (e.g. day2,day3) to exclude from analysis, comma-separated_
+
+excluded_wells = _Well ID to exclude from analysis (e.g. A01,C06), comma-separated_
+
+ovr_channel = _Image channel used for organoid segmentation, e.g. C01_
+
+name_ovr = _Naming of regionprops file; always keep as `regionprops_ovr_`_
+
+iop_cutoff = _Float value 0 to 1 for cutoff threshold for calling a nucleus inside a membrane. Recommended value is 0.6_\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_iop = number of pixels in intersection of membrane and nuclear label / number of pixels in nuclear label_\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Closer to 1 means better match_
+
+### [02OrganoidLinking]
+> _Parameters used during organoid linking_
+
+iou_cutoff = _ Float value 0 to 1 for cutoff threshold for matching RX to R0 object. Recommended value is 0.2_\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_iou = number of pixels in intersection of R0 and RX object label / number of pixels in union of R0 and RX object label_\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Closer to 1 means better match_
 
 # Running scMultipleX
 
