@@ -101,7 +101,7 @@ membrane_seg_channel = _Image channel used for membrane segmentation, in format 
 scMultipleX is installed on tungsten at:
 scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX
 
-and can be run on any machine.
+and can be run on any Linux machine.
 
 To run on CPU cluster, configure the clusterme.sh file 
 From vcl1043, navigate to folder containing clusterme.sh and run:
