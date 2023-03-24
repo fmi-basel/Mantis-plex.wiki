@@ -41,7 +41,7 @@ You should see the demo.ini file listed in directory
 - Navigate to demo.ini and open it in favorite text editor (e.g. Notepad++)
 - Change `base_dir_save` to MY_SAVE_DIR path, save.
 
-6. Back to vcl1060, create a symbolic link for scMultipleX in your home directory bin folder. **This link is persistent and needs to be created only the first time running scMultipleX**:
+6. Back to `vcl1060`, create a symbolic link for scMultipleX in your home directory bin folder. **This link is persistent and needs to be created only the first time running scMultipleX on a given machine**:
 - `cd $HOME`
 - `mkdir -p bin`
 - `ln -s -t bin /tungstenfs/scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX/run_scmultiplex`
