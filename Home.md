@@ -137,7 +137,10 @@ Note:
 - --tasks available are integers 0 - 7
 
 ### On CPU cluster
-To run on CPU cluster, configure the clusterme.sh file 
+To run on CPU cluster, configure the clusterme.sh file. An example file is located at:
+
+/tungstenfs/scratch/gliberal/Code/Common/Repositories/clusterme.sh
+
 From vcl1043, navigate to folder containing clusterme.sh and run:
 
 `sbatch clusterme.sh`
