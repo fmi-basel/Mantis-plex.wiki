@@ -151,13 +151,18 @@ Note:
 - --tasks available are integers 0 - 7
 
 ### On CPU cluster
-To run on CPU cluster, configure the clusterme.sh file. An example file is located at:
+To run on CPU cluster a submission script needs to be created. A basic example that can be used as a start is located at:
 
-/tungstenfs/scratch/gliberal/Code/Common/Repositories/clusterme.sh
+`/tungstenfs/scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX/clusterme.sh`
 
-From vcl1043, navigate to folder containing clusterme.sh and run:
-
-`sbatch clusterme.sh`
+1. Copy clusterme.sh to your own folder, for example MY_SAVE_DIR \
+`cp -t /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR /tungstenfs/scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX/clusterme.sh`
+2. Edit clusterme.sh and change the `config_path` and the `--job-name` options with your favorite edit
+3. SSH to vcl1043 \
+`ssh user@vcl1043.fmi.ch`
+4. navigate to folder containing clusterme.sh using the `cd` command \
+`cd /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR`
+5. run `sbatch clusterme.sh`
 
 
 
