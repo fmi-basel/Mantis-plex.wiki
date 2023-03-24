@@ -44,7 +44,7 @@ You should see the demo.ini file listed in directory
 Make symlink in user home bin directory that points to run_scmultiplex executable:
 - `cd $HOME`
 - `mkdir -p bin`
-- `ln -s -t bin /tungstenfs/scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX/run_scmultiplex``
+- `ln -s -t bin /tungstenfs/scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX/run_scmultiplex`
 - `ls -l bin`
 
 7. Run scMultipleX on test dataset
