@@ -37,12 +37,11 @@ Note to Windows users: use power shell, or Putty.
 You should see the demo.ini file listed in directory
 
 5. Edit this config file:
-- Remote into favorite virtual machine
+- You can edit the file on Tungsten via your local Tungsten mapped drive (W: by default on Windows) or via Remote Desktop (recommended for VPN users) to an FMI workstation
 - Navigate to demo.ini and open it in favorite text editor (e.g. Notepad++)
 - Change `base_dir_save` to MY_SAVE_DIR path, save.
 
-6. **This step needs to be performed only once per machine and user**
-Make symlink in user home bin directory that points to run_scmultiplex executable:
+6. Back to vcl1060, create a symbolic link for scMultipleX in your home directory bin folder. **This link is persistent and needs to be created only the first time running scMultipleX**:
 - `cd $HOME`
 - `mkdir -p bin`
 - `ln -s -t bin /tungstenfs/scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX/run_scmultiplex`
@@ -52,7 +51,7 @@ Make symlink in user home bin directory that points to run_scmultiplex executabl
 
 run_scmultiplex --help
 
-run_scmultiplex --cpus 12 --config /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR/demo.ini --tasks 0 1 2 3 4 5 6 7
+run_scmultiplex --cpus 10 --config /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR/demo.ini --tasks 0 1 2 3 4 5 6 7
 
 8. Check output folder!
 
