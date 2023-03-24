@@ -16,7 +16,7 @@ Install scMultipleX:
 
 
 # Demo Run of scMultipleX
-1. SSH into user@vcl1060.fmi.ch:
+1. SSH or Remote Desktop to vcl1060.fmi.ch . For ssh you can use
 
 `ssh user@vcl1060.fmi.ch`
 
