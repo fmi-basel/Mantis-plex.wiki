@@ -31,7 +31,8 @@ Note to Windows users: use power shell, or Putty.
 `cp -t /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR /tungstenfs/scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX/resources/scMultipleX_testdata/demo.ini`
 
 4. Check that demo.ini it is copied over:
-ls /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR
+
+`ls /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR`
 
 You should see the demo.ini file listed in directory
 
@@ -125,6 +126,16 @@ scMultipleX is installed on tungsten at:
 scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX
 
 and can be run on any Linux machine.
+
+run_scmultiplex --cpus [NUM CORES, INT] --config [PATH TO .INI CONFIG] --tasks [TASKS TO RUN]
+
+Use `run_scmultiplex --help` for details on arguments. 
+
+Note:
+
+- --cpus default is number of cores available for the process on the machine
+- --tasks available are integers 0 - 7
+
 
 To run on CPU cluster, configure the clusterme.sh file 
 From vcl1043, navigate to folder containing clusterme.sh and run:
