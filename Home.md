@@ -58,7 +58,7 @@ run_scmultiplex --cpus 12 --config /tungstenfs/scratch/gliberal/Users/MY_SAVE_DI
 
 # Configuring scMultipleX
 
-[00BuildExperiment]
+### [00BuildExperiment]
 _General parameters for initializing FAIM-HCS experiment structure_
 
 well_pattern = _Regex pattern for recognizing well ID_
@@ -77,7 +77,7 @@ overview_spacing = _Y,X pixel spacing of well overview images, comma-separated_
 
 round_names = _Names of multiplexing rounds, comma-separated_
 
-[00BuildExperiment.round_R0]
+### [00BuildExperiment.round_R0]
 _Round-specific parameters for initializing FAIM-HCS experiment structure_
 
 name = _Round name_
