@@ -115,7 +115,7 @@ iop_cutoff = _Float value 0 to 1 for cutoff threshold for calling a nucleus insi
 ### [02OrganoidLinking]
 > _Parameters used during organoid linking_
 
-iou_cutoff = _ Float value 0 to 1 for cutoff threshold for matching RX to R0 object. Recommended value is 0.2_\
+iou_cutoff = _Float value 0 to 1 for cutoff threshold for matching RX to R0 object. Recommended value is 0.2_\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_iou = number of pixels in intersection of R0 and RX object label / number of pixels in union of R0 and RX object label_\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Closer to 1 means better match_
 
