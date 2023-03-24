@@ -121,11 +121,11 @@ iou_cutoff = _Float value 0 to 1 for cutoff threshold for matching RX to R0 obje
 
 # Running scMultipleX
 
-### On virtual machines
+### On Linux machines
 scMultipleX is installed on tungsten at:
 scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX
 
-and can be run on any Linux machine.
+and can be run on any Linux machine with this conda environment.
 
 run_scmultiplex --cpus [NUM CORES, INT] --config [PATH TO .INI CONFIG] --tasks [TASKS TO RUN]
 
