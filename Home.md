@@ -63,7 +63,7 @@ You should see the demo.ini file listed in directory
 
 7. Run scMultipleX on test dataset
 
-run_scmultiplex --help
+`run_scmultiplex --help`
 
 Let's run each task one by one:
 
