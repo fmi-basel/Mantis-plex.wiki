@@ -65,7 +65,17 @@ You should see the demo.ini file listed in directory
 
 run_scmultiplex --help
 
-run_scmultiplex --cpus 10 --config /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR/demo.ini --tasks 0 1 2 3 4 5 6 7
+Let's run each task one by one:
+
+`run_scmultiplex --cpus 10 --config /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR/demo.ini --tasks 0`
+
+`run_scmultiplex --cpus 10 --config /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR/demo.ini --tasks 0`
+
+etc...
+
+Or we can run multiple tasks at once:
+
+`run_scmultiplex --cpus 10 --config /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR/demo.ini --tasks 0 1 2 3 4 5 6 7`
 
 8. Check output folder!
 
