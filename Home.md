@@ -34,7 +34,7 @@ Install scMultipleX:
 
 `ssh user@vcl1060.fmi.ch`
 
-Note to Windows users: use power shell, or Putty.
+Note to Windows users: use power shell, or Putty. **Don't forget to start a tmux / GNU screen session before starting a long analysis**.
 
 2. Create an output directory (ex. username/scMultiplex-demo-test)
 
