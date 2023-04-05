@@ -178,7 +178,13 @@ To run on CPU cluster a submission script needs to be created. A basic example t
 5. run `sbatch clusterme.sh`
 
 
+# Running scMultipleX
 
+Feature extraction output:
+
+* z_pos_scaled: z-centroid scaled by the z-spacing anisotropy
+* z_pos_img: z-centroid without scaling, matches spacing of raw and label image
+* volume_pix: volume of object, taking into account z-spacing anisotropy
 
 
 
