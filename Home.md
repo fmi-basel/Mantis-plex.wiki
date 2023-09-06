@@ -30,35 +30,33 @@ Install scMultipleX:
 
 
 # Demo Run of scMultipleX
-1. SSH or Remote Desktop to vcl1060.fmi.ch . For ssh you can use
-
-`ssh user@vcl1060.fmi.ch`
+1. SSH or Remote Desktop to a virtual machine.
 
 Note to Windows users: use power shell, or Putty. **Don't forget to start a tmux / GNU screen session before starting a long analysis**.
 
 2. Create an output directory (ex. username/scMultiplex-demo-test)
 
-`mkdir /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR`
+`mkdir /Users/MY_SAVE_DIR`
 
 3. Copy demo config file (demo.ini) to own user folder
 
-`cp -t /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR /tungstenfs/scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX/resources/scMultipleX_testdata/demo.ini`
+`cp -t /Users/MY_SAVE_DIR /Code/Common/Repositories/gliberal-scMultipleX/resources/scMultipleX_testdata/demo.ini`
 
-4. Check that demo.ini it is copied over:
+4. Check that demo.ini is copied over:
 
-`ls /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR`
+`ls /Users/MY_SAVE_DIR`
 
 You should see the demo.ini file listed in directory
 
 5. Edit this config file:
-- You can edit the file on Tungsten via your local Tungsten mapped drive (W: by default on Windows) or via Remote Desktop (recommended for VPN users) to an FMI workstation
-- Navigate to demo.ini and open it in favorite text editor (e.g. Notepad++)
+- You can edit the file via your local mapped drive or via Remote Desktop to a workstation
+- Navigate to demo.ini and open it in your favorite text editor (e.g. Notepad++)
 - Change `base_dir_save` to MY_SAVE_DIR path, save.
 
-6. Back to `vcl1060`, create a symbolic link for scMultipleX in your home directory bin folder. **This link is persistent and needs to be created only the first time running scMultipleX on a given machine**:
+6. Back to the virtual machine, create a symbolic link for scMultipleX in your home directory bin folder. **This link is persistent and needs to be created only the first time running scMultipleX on a given machine**:
 - `cd $HOME`
 - `mkdir -p bin`
-- `ln -s -t bin /tungstenfs/scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX/run_scmultiplex`
+- `ln -s -t bin /Code/Common/Repositories/gliberal-scMultipleX/run_scmultiplex`
 - `ls -l bin`
 
 7. Run scMultipleX on test dataset
@@ -67,15 +65,15 @@ You should see the demo.ini file listed in directory
 
 Let's run each task one by one:
 
-`run_scmultiplex --cpus 10 --config /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR/demo.ini --tasks 0`
+`run_scmultiplex --cpus 10 --config /Users/MY_SAVE_DIR/demo.ini --tasks 0`
 
-`run_scmultiplex --cpus 10 --config /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR/demo.ini --tasks 1`
+`run_scmultiplex --cpus 10 --config /Users/MY_SAVE_DIR/demo.ini --tasks 1`
 
 etc...
 
 Or we can run multiple tasks at once:
 
-`run_scmultiplex --cpus 10 --config /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR/demo.ini --tasks 0 1 2 3 4 5 6 7`
+`run_scmultiplex --cpus 10 --config /Users/MY_SAVE_DIR/demo.ini --tasks 0 1 2 3 4 5 6 7`
 
 8. Check output folder!
 
@@ -146,8 +144,8 @@ iou_cutoff = _Float value 0 to 1 for cutoff threshold for matching RX to R0 obje
 # Running scMultipleX
 
 ### On Linux machines
-scMultipleX is installed on tungsten at:
-scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX
+scMultipleX is installed at:
+/Code/Common/Repositories/gliberal-scMultipleX
 
 and can be run on any Linux machine with this conda environment. See Demo Run section for more details.
 
@@ -166,15 +164,14 @@ Note:
 ### On CPU cluster
 To run on CPU cluster a submission script needs to be created. A basic example that can be used as a start is located at:
 
-`/tungstenfs/scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX/clusterme.sh`
+`/Code/Common/Repositories/gliberal-scMultipleX/clusterme.sh`
 
 1. Copy clusterme.sh to your own folder, for example MY_SAVE_DIR \
-`cp -t /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR /tungstenfs/scratch/gliberal/Code/Common/Repositories/gliberal-scMultipleX/clusterme.sh`
-2. Edit clusterme.sh and change the `config_path` and the `--job-name` options with your favorite edit
-3. SSH to vcl1043 \
-`ssh user@vcl1043.fmi.ch`
+`cp -t /Users/MY_SAVE_DIR /Code/Common/Repositories/gliberal-scMultipleX/clusterme.sh`
+2. Edit clusterme.sh and change the `config_path` and the `--job-name` options with your favorite editor
+3. SSH to the cluster
 4. navigate to folder containing clusterme.sh using the `cd` command \
-`cd /tungstenfs/scratch/gliberal/Users/MY_SAVE_DIR`
+`cd /Users/MY_SAVE_DIR`
 5. run `sbatch clusterme.sh`
 
 
