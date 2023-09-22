@@ -26,7 +26,7 @@ Activate the conda environment:
 
 Install scMultipleX:
 
-`pip install git+https://github.com/fmi-basel/gliberal-scMultipleX.git[plotting]`
+`pip install 'scmultiplex @ git+https://github.com/fmi-basel/gliberal-scMultipleX.git#scmultiplex[plotting]'`
 
 
 # Demo Run of scMultipleX
