@@ -16,9 +16,9 @@ The workflow consists of the following tasks:
 
 # Installation
 
-Create new conda environment with python 3.8+:
+Create new conda environment with python 3.9:
 
-`conda create -n scmpx python=3.8`
+`conda create -n scmpx python=3.9`
 
 Activate the conda environment:
 
@@ -26,7 +26,7 @@ Activate the conda environment:
 
 Install scMultipleX:
 
-`pip install git+https://github.com/fmi-basel/gliberal-scMultipleX.git`
+`pip install git+https://github.com/fmi-basel/gliberal-scMultipleX.git[plotting]`
 
 
 # Demo Run of scMultipleX
